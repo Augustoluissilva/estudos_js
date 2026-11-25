@@ -1,0 +1,52 @@
+//Nível 4: Laços de Repetição, Contadores e Acumuladores (46 a 60)
+//46. Escreva um laço while que conte de 1 a 10 e exiba no console.
+let contador = 0;
+while(contador < 10){
+    contador += 1;
+    console.log(contador);
+}
+//47. Escreva um laço while que faça uma contagem regressiva de 10 a 0.
+let contadorRegressivo = 10;
+while(contadorRegressivo > 0){
+    contadorRegressivo -= 1;
+    console.log(contadorRegressivo);
+}
+//48. Crie uma função que calcule a tabuada de um número de 1 a 10 usando while.
+let numeroCalculadora = parseInt(prompt('insira um número:'));
+function calculadoraWhile(nu){
+    let contadorCalculadora = 1;
+    while(contadorCalculadora <= 10){
+        let resultaddo = nu * contadorCalculadora;
+        console.log(`${nu} X ${contadorCalculadora} = ${resultaddo}`);
+        contadorCalculadora++
+    }
+}
+calculadoraWhile(numeroCalculadora);
+//49. Crie uma função que calcule a tabuada de um número usando for.
+let numeroCalcuFor = parseInt(prompt('Digite um número:'));
+function calculadoraFor (nume){
+    for(multiplicador = 1; multiplicador <=10; multiplicador++){
+        let resultado = nume * multiplicador;
+        console.log(`${nume} X ${multiplicador} = ${resultado}`);
+    }
+
+}
+calculadoraFor(numeroCalcuFor);
+//50. Calcule a soma de todos os números inteiros de 1 a 100 usando um laço.
+let numeroInteiro = 0;
+for(let soma =1; soma <= 100; soma++){
+    numeroInteiro += soma;
+   
+}
+ console.log(numeroInteiro);
+//51. Crie uma função para calcular o fatorial de um número recebido por parâmetro.
+
+//52. Exiba todos os números pares entre 1 e 50.
+//53. Exiba todos os números ímpares entre 1 e 50.
+//54. Crie uma função que receba $N$ e retorne a soma de todos os números pares de 1 até $N$.
+//55. Escreva um algoritmo que conte quantos números negativos existem em uma sequência dada.
+//56. Crie um laço que continue pedindo uma confirmação até que o usuário digite "sim".
+//57. Calcule a média de 5 números digitados pelo usuário acumulando o valor em um laço.
+//58. Crie um laço para gerar os primeiros 10 números da sequência de Fibonacci.
+//59. Crie uma função que verifique se um número é primo.
+//60. Simule um cofre que pede uma senha e permite até 3 tentativas antes de bloquear.
