@@ -40,9 +40,30 @@ for(let soma =1; soma <= 100; soma++){
 }
  console.log(numeroInteiro);
 //51. Crie uma função para calcular o fatorial de um número recebido por parâmetro.
-
+let solicitarNumero = parseInt(prompt('Digite um número:'));
+let resultadoFatorial = calculaFatorial(solicitarNumero);
+function calculaFatorial(numero){
+    let resultado = 1;
+    for( let multi = 1; multi <= numero; multi++){
+       resultado *= multi;
+    }
+    return resultado;
+}
+console.log(resultadoFatorial);
 //52. Exiba todos os números pares entre 1 e 50.
+    for(let numePares = 0; numePares <= 50; numePares++){
+        if(numePares % 2 == 0){
+            console.log(numePares);
+        }
+    }
+
+
 //53. Exiba todos os números ímpares entre 1 e 50.
+for(let nu = 1; nu <=50; nu++){
+    if(nu %2 !== 0){
+        console.log(`Os números impares de 1 a 50 são: ${nu}`);
+    }
+}
 //54. Crie uma função que receba $N$ e retorne a soma de todos os números pares de 1 até $N$.
 //55. Escreva um algoritmo que conte quantos números negativos existem em uma sequência dada.
 //56. Crie um laço que continue pedindo uma confirmação até que o usuário digite "sim".
