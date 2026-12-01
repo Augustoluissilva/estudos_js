@@ -87,11 +87,19 @@ while(pedirPalavraDeConfirmacao !=="sim"){
    }
 }
 //57. Calcule a média de 5 números digitados pelo usuário acumulando o valor em um laço.
+let numero = 0;
+for(let numeros = 1; numeros <= 5; numeros++){
+    let pedirNumero = parseFloat(prompt(`numero ${numeros}/5 - Digite um número:`));
+    numero += pedirNumero;
+}
+
+let media = numero / 5;
+console.log(`A média entre os números é de ${media}`);
 //58. Crie um laço para gerar os primeiros 10 números da sequência de Fibonacci.
 //59. Crie uma função que verifique se um número é primo.
 //60. Simule um cofre que pede uma senha e permite até 3 tentativas antes de bloquear.
 let senha = '0515';
-let acertou = false
+let acertou = false;
 
 for(let tentativas = 1; tentativas <= 3; tentativas++){
     let pedirSenha = prompt(`Tentativa ${tentativas}/3 - Digite sua senha:`);
