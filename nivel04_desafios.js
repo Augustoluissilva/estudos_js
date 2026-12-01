@@ -95,8 +95,25 @@ for(let numeros = 1; numeros <= 5; numeros++){
 
 let media = numero / 5;
 console.log(`A média entre os números é de ${media}`);
-//58. Crie um laço para gerar os primeiros 10 números da sequência de Fibonacci.
+//58. Crie um laço para gerar os primeiros 10 números da sequência de Fibonacci.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 //59. Crie uma função que verifique se um número é primo.
+//Número primo é aquele que só pode ser dividido por 1 ou por ele mesmo
+let pedirNumeroPrimo = parseInt(prompt('Digite um número para verificar se é primo ou não:'));
+let resultadoDaVerificacao = numeroPrimo(pedirNumeroPrimo);
+function numeroPrimo(nuPrimo){
+let divisaoResultado = 0;
+   for(let divisor = 1; divisor <= nuPrimo; divisor++){
+    if(nuPrimo % divisor == 0){
+        divisaoResultado ++;
+    }
+   }
+   if(divisaoResultado == 2){
+    return 'É primo';
+   }else{
+     return 'Não é primo';
+   }
+}
+console.log(resultadoDaVerificacao)
 //60. Simule um cofre que pede uma senha e permite até 3 tentativas antes de bloquear.
 let senha = '0515';
 let acertou = false;
