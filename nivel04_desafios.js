@@ -65,9 +65,46 @@ for(let nu = 1; nu <=50; nu++){
     }
 }
 //54. Crie uma função que receba $N$ e retorne a soma de todos os números pares de 1 até $N$.
+let numeroSolicitado = parseInt(prompt('Insira um número qualquer:'));
+let resultadoDaSoma = somaDeNumerosPares(numeroSolicitado);
+function somaDeNumerosPares(n){
+let soma = 0;
+for(let i = 1; i <= n; i++){
+    if( i %2 == 0){     
+        soma += i ;  
+    }
+}
+ return soma;
+}
+console.log(resultadoDaSoma);
 //55. Escreva um algoritmo que conte quantos números negativos existem em uma sequência dada.
 //56. Crie um laço que continue pedindo uma confirmação até que o usuário digite "sim".
+let pedirPalavraDeConfirmacao = prompt('Digite a palavra de confirmação:');
+while(pedirPalavraDeConfirmacao !=="sim"){
+   pedirPalavraDeConfirmacao = prompt('Digite a palavra de confirmação:');
+   if(pedirPalavraDeConfirmacao == "sim"){
+    alert('Você digitou a palavra de confirmação correta!');
+   }
+}
 //57. Calcule a média de 5 números digitados pelo usuário acumulando o valor em um laço.
 //58. Crie um laço para gerar os primeiros 10 números da sequência de Fibonacci.
 //59. Crie uma função que verifique se um número é primo.
 //60. Simule um cofre que pede uma senha e permite até 3 tentativas antes de bloquear.
+let senha = '0515';
+let acertou = false
+
+for(let tentativas = 1; tentativas <= 3; tentativas++){
+    let pedirSenha = prompt(`Tentativa ${tentativas}/3 - Digite sua senha:`);
+
+    if(pedirSenha == senha){
+        alert('Acesso Liberado');
+        acertou = true;
+        break;
+    }else{
+        alert('Senha incorreta');
+    }
+}
+
+ if(pedirSenha !== senha){
+        alert('Cofre Bloqueado');
+}
